@@ -16,14 +16,13 @@ Follow these steps to install the PIQUE Visualizer:
 1. **Clone the Repository**
    First, clone the PIQUE Visualizer repository to your local machine using Git:
    ```bash
-   git clone https://github.com/YOUR_GITHUB/PIQUE_Visualizer.git
+   git clone https://github.com/MSUSEL/msusel-pique-visualizer.git
    ```
-   Replace `YOUR_GITHUB` with the actual username or organization name under which the repository is hosted.
 
 2. **Navigate to the Project Directory**
    After cloning, change into the project directory:
    ```bash
-   cd PIQUE_Visualizer
+   cd msusel-pique-visualizer
    ```
 
 3. **Install Dependencies**
