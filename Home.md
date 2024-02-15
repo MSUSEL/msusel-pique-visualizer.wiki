@@ -1,7 +1,6 @@
 
 # Welcome to the PIQUE Visualizer Wiki
 
-![PIQUE Logo](./src/assets/PIQUE_svg.svg)
 
 ## Overview
 
